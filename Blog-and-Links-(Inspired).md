@@ -1,6 +1,18 @@
-Welcome to the Blogs wiki!
-This is place where I am going to store Everything I read Everyday!
-Its from one of the blogs[DevNambi](http://devnambi.com/2015/end-of-year-done/)<Check it out!>
-Inspired by this, I've decided that Even I lack Eidetic memory.
-So, What I deem Important will be Pasted here for Future Reference.
+### Welcome to my personal Log!
+This place shall Contain
+1. Links
+2. Blog Posts.
+3. Images That I find interesting or Funny.
+4. Code that I love.
+5. Things I did not read, but sounds interesting.
+
+This blog is inspired by  [Devnambi](http://devnambi.com/2015/end-of-year-done/) < This
+He has a better and bigger Collection, I urge you to check it out.
+
+meanwhile, I'm going to replicate that.
+
+Till then.
+
+
+
 
